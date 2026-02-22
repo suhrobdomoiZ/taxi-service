@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS orders(
+
+);
+
+DROP TABLE IF EXISTS orders;
